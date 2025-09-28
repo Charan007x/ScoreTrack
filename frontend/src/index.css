@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.dark body {
+  @apply bg-dark-primary text-white;
+}
+
+.dark button {
+  @apply bg-dark-secondary hover:bg-dark-accent text-white border-dark-text;
+}
+
+.dark input, .dark select, .dark textarea {
+  @apply bg-dark-secondary text-white border-dark-text focus:border-dark-text focus:ring-dark-text;
+}
+
+.dark table {
+  @apply bg-dark-secondary text-white;
+}
+
+.dark th {
+  @apply bg-dark-accent text-white;
+}
+
+.dark tr:nth-child(even) {
+  @apply bg-dark-primary;
+}
+
+.dark a {
+  @apply text-dark-text hover:text-dark-highlight;
+}
+
+.dark .card, .dark .panel {
+  @apply bg-dark-secondary border-dark-text shadow-neon;
+}
+
+.dark .header, .dark .footer {
+  @apply bg-dark-accent text-white;
+}
+
+/* Shiny elements */
+.dark .shiny-btn {
+  @apply bg-dark-accent text-white border border-dark-text hover:shadow-neon-lg;
+}
+
+.dark .shiny-card {
+  @apply bg-dark-secondary border border-dark-text shadow-neon;
+}
+
+.dark .shiny-text {
+  @apply text-dark-text;
+}

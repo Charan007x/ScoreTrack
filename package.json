@@ -1,0 +1,34 @@
+{
+  "name": "mern-batch-management",
+  "version": "1.0.0",
+  "description": "MERN stack application for managing student batches and Excel file uploads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npm run dev",
+    "install-server": "npm install",
+    "install-client": "cd frontend && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "check-mongo": "node -e \"require('mongoose').connect('mongodb://localhost:27017/batch-management').then(() => { console.log('✅ MongoDB OK'); process.exit(0); }).catch(() => { console.log('❌ MongoDB not running'); process.exit(1); })\"",
+    "test-api": "node test-backend.js",
+    "test-curl": "curl http://localhost:5000/api/test"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["mern", "mongodb", "express", "react", "node"],
+  "author": "",
+  "license": "MIT"
+}
